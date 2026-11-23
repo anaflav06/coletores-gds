@@ -30,8 +30,8 @@
       "id": "5ccb26cf-ce0a-4a18-97d5-c3bf70e5bae5",
       "nome_equipamento": "GDS2026-08",
       "tipo": "COLETOR",
-      "localizacao": "CDSP2",
-      "status": "EM USO",
+      "localizacao": "ASSISTÊNCIA",
+      "status": "EM ASSISTÊNCIA",
       "responsavel_atual": "EXPEDIÇÃO",
       "imei": "357917081016879",
       "wifi_mac": "94:FB:29:C5:D8:E1",
@@ -45,10 +45,10 @@
       "senha_pin": "",
       "email": "gdslog.coletor08@gmail.com",
       "senha_equipamento": "C0letor8",
-      "observacao": "08/08/2025 TELA QUEBRADA ; 29/09 RETORNOU CONSERTADO   \n28/09/2026 ESTÁ INDO PARA ASSISTENCIA PQ É BLOQUEADO E ESTÁ SAINDO DOS APLICATIVOS SOZINHO",
+      "observacao": "08/08/2025 TELA QUEBRADA ; 29/09 RETORNOU CONSERTADO   \n28/09/2026 ESTÁ INDO PARA ASSISTENCIA PQ É BLOQUEADO E ESTÁ SAINDO DOS APLICATIVOS SOZINHO\n23/11/2026 TELA QUEBBRADA",
       "data_atualizacao": "2026-09-16",
       "criado_em": "2026-09-16T14:37:21",
-      "atualizado_em": "2026-11-03T13:48:33",
+      "atualizado_em": "2026-11-23T12:31:17",
       "criado_por": "julia"
     },
     {
@@ -772,6 +772,21 @@
       "observacao": "Movimentação gerada automaticamente pela edição do cadastro.",
       "registrado_em": "2026-11-09T16:10:34",
       "registrado_por": "julia"
+    },
+    {
+      "id": "602e846b-f0d0-4714-a540-fc9de292d5a0",
+      "equipamento_id": "5ccb26cf-ce0a-4a18-97d5-c3bf70e5bae5",
+      "equipamento": "GDS2026-08",
+      "data": "2026-11-23",
+      "origem": "CDSP2",
+      "destino": "ASSISTÊNCIA",
+      "responsavel_anterior": "EXPEDIÇÃO",
+      "responsavel_novo": "EXPEDIÇÃO",
+      "status_anterior": "EM USO",
+      "status_novo": "EM ASSISTÊNCIA",
+      "observacao": "Movimentação gerada automaticamente pela edição do cadastro.",
+      "registrado_em": "2026-11-23T12:31:17",
+      "registrado_por": "julia"
     }
   ],
   "assistencias": [],
@@ -1143,6 +1158,14 @@
       "acao": "EDIÇÃO EQUIPAMENTO",
       "item_id": "088eb55c-e0f4-4ecc-8664-787d37637949",
       "detalhe": "GDS2025-26"
+    },
+    {
+      "id": "a556fa3e-fc27-407a-9e4d-eeadca1a792a",
+      "data_hora": "2026-11-23T12:31:17",
+      "usuario": "julia",
+      "acao": "EDIÇÃO EQUIPAMENTO",
+      "item_id": "5ccb26cf-ce0a-4a18-97d5-c3bf70e5bae5",
+      "detalhe": "GDS2026-08"
     }
   ]
 }
