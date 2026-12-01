@@ -32,7 +32,7 @@
       "tipo": "COLETOR",
       "localizacao": "ASSISTÊNCIA",
       "status": "EM ASSISTÊNCIA",
-      "responsavel_atual": "EXPEDIÇÃO",
+      "responsavel_atual": "ASSISTÊNCIA",
       "imei": "357917081016879",
       "wifi_mac": "94:FB:29:C5:D8:E1",
       "pn_modelo": "TC25BJ10C102BR",
@@ -48,7 +48,7 @@
       "observacao": "08/08/2025 TELA QUEBRADA ; 29/09 RETORNOU CONSERTADO   \n28/09/2026 ESTÁ INDO PARA ASSISTENCIA PQ É BLOQUEADO E ESTÁ SAINDO DOS APLICATIVOS SOZINHO\n23/11/2026 TELA QUEBBRADA",
       "data_atualizacao": "2026-09-16",
       "criado_em": "2026-09-16T14:37:21",
-      "atualizado_em": "2026-11-23T13:40:12",
+      "atualizado_em": "2026-12-01T14:41:46",
       "criado_por": "julia"
     },
     {
@@ -787,6 +787,21 @@
       "observacao": "Movimentação gerada automaticamente pela edição do cadastro.",
       "registrado_em": "2026-11-23T12:31:17",
       "registrado_por": "julia"
+    },
+    {
+      "id": "f652f024-7d3b-450a-9705-076e813fd991",
+      "equipamento_id": "5ccb26cf-ce0a-4a18-97d5-c3bf70e5bae5",
+      "equipamento": "GDS2026-08",
+      "data": "2026-12-01",
+      "origem": "ASSISTÊNCIA",
+      "destino": "ASSISTÊNCIA",
+      "responsavel_anterior": "EXPEDIÇÃO",
+      "responsavel_novo": "ASSISTÊNCIA",
+      "status_anterior": "EM ASSISTÊNCIA",
+      "status_novo": "EM ASSISTÊNCIA",
+      "observacao": "Movimentação gerada automaticamente pela edição do cadastro.",
+      "registrado_em": "2026-12-01T14:41:46",
+      "registrado_por": "julia"
     }
   ],
   "assistencias": [],
@@ -1170,6 +1185,14 @@
     {
       "id": "8ac95834-d707-4e05-a35b-0bf5ccbe7e1b",
       "data_hora": "2026-11-23T13:40:12",
+      "usuario": "julia",
+      "acao": "EDIÇÃO EQUIPAMENTO",
+      "item_id": "5ccb26cf-ce0a-4a18-97d5-c3bf70e5bae5",
+      "detalhe": "GDS2026-08"
+    },
+    {
+      "id": "b016cefd-43f9-416c-807d-33538c606809",
+      "data_hora": "2026-12-01T14:41:46",
       "usuario": "julia",
       "acao": "EDIÇÃO EQUIPAMENTO",
       "item_id": "5ccb26cf-ce0a-4a18-97d5-c3bf70e5bae5",
