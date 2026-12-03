@@ -71,9 +71,9 @@
       "email": "gdslog.coletor02@gmail.com",
       "senha_equipamento": "Coletor02",
       "observacao": "15/12/2025- BOTÃO DE LEITURA ; 19/12/2025 RETONOU CONSERTADO  23/11/2026 DERRETEU A ENTRADA DO CARREGADOR 03/12/2026 VOLTOU DA ASSITÊNCIA",
-      "data_atualizacao": "2026-09-22",
+      "data_atualizacao": "2026-12-03",
       "criado_em": "2026-09-22T19:55:33",
-      "atualizado_em": "2026-12-03T19:22:55",
+      "atualizado_em": "2026-12-03T19:23:06",
       "criado_por": "julia"
     },
     {
@@ -1201,6 +1201,14 @@
     {
       "id": "1f28f633-3866-407e-a262-92009a524c8e",
       "data_hora": "2026-12-03T19:22:55",
+      "usuario": "julia",
+      "acao": "EDIÇÃO EQUIPAMENTO",
+      "item_id": "aab64cab-e8aa-43c2-a133-5e6df034a09b",
+      "detalhe": "GDS2026-02"
+    },
+    {
+      "id": "89fffe7e-a2f0-4fed-ba44-cae32e59bedd",
+      "data_hora": "2026-12-03T19:23:06",
       "usuario": "julia",
       "acao": "EDIÇÃO EQUIPAMENTO",
       "item_id": "aab64cab-e8aa-43c2-a133-5e6df034a09b",
