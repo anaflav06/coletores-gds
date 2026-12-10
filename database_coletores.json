@@ -320,10 +320,10 @@
       "senha_pin": "",
       "email": "gds.coletor25@gmail.com",
       "senha_equipamento": "Coletor25@gds",
-      "observacao": "",
+      "observacao": "VOLTOU DA MANUTENÇÃO 10/12",
       "data_atualizacao": "2026-10-30",
       "criado_em": "2026-10-30T18:35:44",
-      "atualizado_em": "2026-10-30T18:48:20",
+      "atualizado_em": "2026-12-10T21:17:09",
       "criado_por": "julia"
     },
     {
@@ -1213,6 +1213,14 @@
       "acao": "EDIÇÃO EQUIPAMENTO",
       "item_id": "aab64cab-e8aa-43c2-a133-5e6df034a09b",
       "detalhe": "GDS2026-02"
+    },
+    {
+      "id": "e7649a4c-7eb5-4176-97cb-1e0a440c6961",
+      "data_hora": "2026-12-10T21:17:09",
+      "usuario": "julia",
+      "acao": "EDIÇÃO EQUIPAMENTO",
+      "item_id": "d404346e-4b17-4478-9184-7110e9d6ee26",
+      "detalhe": "GDS2026-25"
     }
   ]
 }
