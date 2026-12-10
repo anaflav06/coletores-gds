@@ -30,9 +30,9 @@
       "id": "5ccb26cf-ce0a-4a18-97d5-c3bf70e5bae5",
       "nome_equipamento": "GDS2026-08",
       "tipo": "COLETOR",
-      "localizacao": "ASSISTÊNCIA",
-      "status": "EM ASSISTÊNCIA",
-      "responsavel_atual": "ASSISTÊNCIA",
+      "localizacao": "CDSP2",
+      "status": "EM USO",
+      "responsavel_atual": "EXPEDIÇÃO",
       "imei": "357917081016879",
       "wifi_mac": "94:FB:29:C5:D8:E1",
       "pn_modelo": "TC25BJ10C102BR",
@@ -45,10 +45,10 @@
       "senha_pin": "",
       "email": "gdslog.coletor08@gmail.com",
       "senha_equipamento": "C0letor8",
-      "observacao": "08/08/2025 TELA QUEBRADA ; 29/09 RETORNOU CONSERTADO   \n28/09/2026 ESTÁ INDO PARA ASSISTENCIA PQ É BLOQUEADO E ESTÁ SAINDO DOS APLICATIVOS SOZINHO\n23/11/2026 TELA QUEBBRADA",
+      "observacao": "08/08/2025 TELA QUEBRADA ; 29/09 RETORNOU CONSERTADO   \n28/09/2026 ESTÁ INDO PARA ASSISTENCIA PQ É BLOQUEADO E ESTÁ SAINDO DOS APLICATIVOS SOZINHO\n23/11/2026 TELA QUEBBRADA\n10/12/2026 VOLTOU DA ASSISTENCIA",
       "data_atualizacao": "2026-09-16",
       "criado_em": "2026-09-16T14:37:21",
-      "atualizado_em": "2026-12-01T14:41:46",
+      "atualizado_em": "2026-12-10T21:38:50",
       "criado_por": "julia"
     },
     {
@@ -802,6 +802,21 @@
       "observacao": "Movimentação gerada automaticamente pela edição do cadastro.",
       "registrado_em": "2026-12-01T14:41:46",
       "registrado_por": "julia"
+    },
+    {
+      "id": "025bfcd6-6590-41b6-ac69-46a96253d7b5",
+      "equipamento_id": "5ccb26cf-ce0a-4a18-97d5-c3bf70e5bae5",
+      "equipamento": "GDS2026-08",
+      "data": "2026-12-10",
+      "origem": "ASSISTÊNCIA",
+      "destino": "CDSP2",
+      "responsavel_anterior": "ASSISTÊNCIA",
+      "responsavel_novo": "EXPEDIÇÃO",
+      "status_anterior": "EM ASSISTÊNCIA",
+      "status_novo": "EM USO",
+      "observacao": "Movimentação gerada automaticamente pela edição do cadastro.",
+      "registrado_em": "2026-12-10T21:38:50",
+      "registrado_por": "julia"
     }
   ],
   "assistencias": [],
@@ -1221,6 +1236,14 @@
       "acao": "EDIÇÃO EQUIPAMENTO",
       "item_id": "d404346e-4b17-4478-9184-7110e9d6ee26",
       "detalhe": "GDS2026-25"
+    },
+    {
+      "id": "3383b040-7ce1-47f2-8add-3f53513e3df0",
+      "data_hora": "2026-12-10T21:38:50",
+      "usuario": "julia",
+      "acao": "EDIÇÃO EQUIPAMENTO",
+      "item_id": "5ccb26cf-ce0a-4a18-97d5-c3bf70e5bae5",
+      "detalhe": "GDS2026-08"
     }
   ]
 }
